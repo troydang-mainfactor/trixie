@@ -1390,6 +1390,7 @@
         "image_rJP7JV",
         "image_bihHB7"
       ],
+      "disabled": true,
       "custom_css": [
         ".section,.page-width,.color-scheme,[class*=\"color-\"],.gradient {background: #000000 !important;}"
       ],
@@ -1730,7 +1731,6 @@
       "block_order": [
         "group_k9t3eh"
       ],
-      "disabled": true,
       "name": "Gifts by Vibe",
       "settings": {
         "collection_list": [
@@ -2727,7 +2727,6 @@
         "image_6JyCxz",
         "image_A4Jkwx"
       ],
-      "disabled": true,
       "name": "Premium Image Grid Trixie Hollow",
       "settings": {
         "columns": 4,
