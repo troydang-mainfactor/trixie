@@ -120,7 +120,7 @@
         "text_AiKM89": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>TODAY ONLY! </strong>No code required. Discount automatically applied in cart.</p>",
+            "text": "<p><strong>TODAY ONLY! </strong>No code required. Add Lash applicator and lash to cart. Discount automatically applied.</p>",
             "split_on_dash": false,
             "width": "fit-content",
             "max_width": "normal",
