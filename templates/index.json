@@ -9,6 +9,184 @@
  */
 {
   "sections": {
+    "hero_4WXGUK": {
+      "type": "hero",
+      "blocks": {
+        "text_fMfNgV": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Day 1</strong></p>",
+            "split_on_dash": false,
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "1.125rem",
+            "line_height": "tight",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "background": false,
+            "background_color": "#ffffff",
+            "corner_radius": 0,
+            "padding-block-start": 10,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_7ecKwp": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Free</h2>",
+            "split_on_dash": false,
+            "width": "fit-content",
+            "max_width": "narrow",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-accent--family)",
+            "font_size": "5.5rem",
+            "line_height": "tight",
+            "letter_spacing": "loose",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "#000000",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_NHTWVp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Precision Liner Brush</p>",
+            "split_on_dash": false,
+            "width": "fit-content",
+            "max_width": "narrow",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-accent--family)",
+            "font_size": "1.5rem",
+            "line_height": "tight",
+            "letter_spacing": "loose",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "#000000",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_WgEcxC": {
+          "type": "text",
+          "settings": {
+            "text": "<p>&nbsp;with any Hotline Gel Liner</p>",
+            "split_on_dash": false,
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "0.875rem",
+            "line_height": "tight",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "background": false,
+            "background_color": "#ffffff",
+            "corner_radius": 0,
+            "padding-block-start": 10,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_gDTEAK": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>ONE DAY ONLY! </strong>To redeem, add Hotline Gel Liner to cart.</p>",
+            "split_on_dash": false,
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "0.625rem",
+            "line_height": "tight",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "background": false,
+            "background_color": "#ffffff",
+            "corner_radius": 0,
+            "padding-block-start": 10,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_fMfNgV",
+        "text_7ecKwp",
+        "text_NHTWVp",
+        "text_WgEcxC",
+        "text_gDTEAK"
+      ],
+      "name": "12 Deals of Trixmas",
+      "settings": {
+        "media_type_1": "image",
+        "image_1": "shopify://shop_images/Untitled-4-expanded.jpg",
+        "media_type_2": "image",
+        "stack_media_on_mobile": false,
+        "custom_mobile_media": true,
+        "media_type_1_mobile": "image",
+        "image_1_mobile": "shopify://shop_images/Mobile-Homepage-BFCM-v2.jpg",
+        "media_type_2_mobile": "image",
+        "link": "",
+        "open_in_new_tab": false,
+        "content_direction": "column",
+        "vertical_on_mobile": false,
+        "horizontal_alignment": "center",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 0,
+        "section_width": "page-width",
+        "section_height": "custom",
+        "section_height_custom": 37,
+        "mobile_aspect_ratio": "1 / 1",
+        "content_position": "default",
+        "content_position_mobile": "center-center",
+        "background_color": "#f594be",
+        "toggle_overlay": false,
+        "overlay_color": "#f594be",
+        "overlay_style": "solid",
+        "gradient_direction": "to bottom",
+        "blurred_reflection": false,
+        "reflection_opacity": 75,
+        "padding-block-start": 20,
+        "padding-block-end": 20
+      }
+    },
     "hero_JyLXCp": {
       "type": "hero",
       "blocks": {
@@ -150,6 +328,7 @@
         "text_YhCwCB",
         "text_7aLxYh"
       ],
+      "disabled": true,
       "name": "12 Deals of Trixmas",
       "settings": {
         "media_type_1": "image",
@@ -3041,7 +3220,7 @@
     }
   },
   "order": [
-    "hero_JyLXCp",
+    "hero_4WXGUK",
     "product_list_ki8mrk",
     "hero_yRQCVL",
     "hero_iWETEJ",
@@ -3056,6 +3235,7 @@
     "product_list_fa6P9H",
     "hero_jVaWmY",
     "image_grid_premium_LYJpTw",
+    "hero_JyLXCp",
     "hero_HzznB9",
     "1785093859400218fe",
     "1794863720d78edfb8"
