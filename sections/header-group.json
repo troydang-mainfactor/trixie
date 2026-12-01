@@ -17,6 +17,7 @@
         "announcement_j8Tgfi": {
           "type": "_announcement",
           "name": "t:names.announcement",
+          "disabled": true,
           "settings": {
             "text": "<strong>BLACK FRIDAY IS HERE!</strong> Up To 70% Off Sitewide",
             "link": "shopify://collections/bestsellers",
@@ -32,6 +33,7 @@
         "announcement_gMfUKr": {
           "type": "_announcement",
           "name": "t:names.announcement",
+          "disabled": true,
           "settings": {
             "text": "Free Lipstick with an $80 Purchase",
             "link": "shopify://collections/bestsellers",
