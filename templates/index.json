@@ -151,7 +151,6 @@
         "text_aVdHYy",
         "text_AiKM89"
       ],
-      "disabled": true,
       "name": "Day 2",
       "settings": {
         "media_type_1": "image",
@@ -185,8 +184,8 @@
         "gradient_direction": "to bottom",
         "blurred_reflection": false,
         "reflection_opacity": 75,
-        "padding-block-start": 20,
-        "padding-block-end": 20
+        "padding-block-start": 100,
+        "padding-block-end": 100
       }
     },
     "product_list_Ny8bXB": {
@@ -573,7 +572,6 @@
           ]
         }
       },
-      "disabled": true,
       "name": "Day 2 Collection",
       "settings": {
         "collection": "lashes",
@@ -736,6 +734,7 @@
         "text_WgEcxC",
         "text_gDTEAK"
       ],
+      "disabled": true,
       "name": "12 Deals of Trixmas",
       "settings": {
         "media_type_1": "image",
@@ -1156,6 +1155,7 @@
           ]
         }
       },
+      "disabled": true,
       "name": "Day 1 Collection",
       "settings": {
         "collection": "12-deals-of-trixmas-day-1",
