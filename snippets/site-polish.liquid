@@ -15,23 +15,15 @@
   }
 
   {%- if settings.section_reveal %}
-    /* Sections fade in as they scroll into view. Opacity only, so fixed/sticky children keep working. */
+    /* Sections fade in once as they scroll into view. A one-time class (set by the script below) instead of a
+       scroll-linked animation-timeline: Safari ties those to every scroll frame and the page stutters/jumps. */
     @media (prefers-reduced-motion: no-preference) {
-      @supports (animation-timeline: view()) {
-        main > .shopify-section:not(:first-child) {
-          animation: section-reveal linear both;
-          animation-timeline: view();
-          animation-range: entry 0% entry 30%;
-        }
+      html.js-reveal main > .shopify-section:not(:first-child) {
+        transition: opacity 600ms ease;
       }
-    }
 
-    @keyframes section-reveal {
-      from {
+      html.js-reveal main > .shopify-section:not(:first-child):not(.is-revealed) {
         opacity: 0;
-      }
-      to {
-        opacity: 1;
       }
     }
   {%- endif %}
@@ -458,3 +450,25 @@
     border-radius: 0;
   }
 {% endstyle %}
+
+{%- if settings.section_reveal and request.design_mode == false %}
+  <script>
+    if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          // Hide only once the observer has proven it runs, so a stalled observer can never leave sections invisible
+          document.documentElement.classList.add('js-reveal');
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            entry.target.classList.add('is-revealed');
+            revealObserver.unobserve(entry.target);
+          }
+        },
+        { rootMargin: '0px 0px -10% 0px' }
+      );
+      document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('main > .shopify-section:not(:first-child)').forEach((s) => revealObserver.observe(s));
+      });
+    }
+  </script>
+{%- endif %}
