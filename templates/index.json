@@ -359,7 +359,7 @@
         "icons_shape": "circle",
         "section_width": "page-width",
         "gap": 12,
-        "background_color": "#F392BD",
+        "background_color": "#f392bd",
         "padding-block-start": 0,
         "padding-block-end": 36
       }
