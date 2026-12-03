@@ -81,13 +81,9 @@
     overflow: hidden;
   }
 
-  /**
-   * By default, slideshows have overflow: hidden (no compositor layer).
-   * When the slideshow enters the viewport, JavaScript adds [in-viewport] which enables scrolling.
-   */
-  slideshow-component:not([in-viewport]) slideshow-slides {
-    overflow: hidden;
-  }
+  /* Test: carousels stay scrollable. Horizon toggled overflow hidden/auto as each one crossed 100px
+     outside the viewport; on iOS Safari that rebuilds the scroll tree mid-scroll and appears to throw
+     the page back, looping at the carousel edge. */
 
   slideshow-component[mobile-disabled] slideshow-slides {
     @media screen and (max-width: 749px) {
