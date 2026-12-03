@@ -151,7 +151,6 @@
         "text_aVdHYy",
         "text_AiKM89"
       ],
-      "disabled": true,
       "name": "Day 3",
       "settings": {
         "media_type_1": "image",
@@ -174,7 +173,7 @@
         "gap": 0,
         "section_width": "page-width",
         "section_height": "custom",
-        "section_height_custom": 37,
+        "section_height_custom": 0,
         "mobile_aspect_ratio": "1 / 1",
         "content_position": "default",
         "content_position_mobile": "center-center",
@@ -185,8 +184,8 @@
         "gradient_direction": "to bottom",
         "blurred_reflection": false,
         "reflection_opacity": 75,
-        "padding-block-start": 100,
-        "padding-block-end": 100
+        "padding-block-start": 23,
+        "padding-block-end": 71
       }
     },
     "product_list_wBgkCr": {
@@ -573,7 +572,6 @@
           ]
         }
       },
-      "disabled": true,
       "name": "Day 3 Cream Blush",
       "settings": {
         "collection": "cream-blush",
@@ -979,7 +977,6 @@
           ]
         }
       },
-      "disabled": true,
       "name": "Day 3 Powder Blush",
       "settings": {
         "collection": "powder-blush",
@@ -1143,6 +1140,7 @@
         "text_6miNeX",
         "text_G8YKNM"
       ],
+      "disabled": true,
       "name": "Day 2",
       "settings": {
         "media_type_1": "image",
