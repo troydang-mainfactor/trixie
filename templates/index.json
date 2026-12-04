@@ -15,7 +15,7 @@
         "text_nctcfz": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Day 4</strong></p>",
+            "text": "<p><strong>Day 5</strong></p>",
             "split_on_dash": false,
             "width": "fit-content",
             "max_width": "normal",
@@ -40,6 +40,7 @@
         },
         "text_MXdD3B": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "<h2>20% Off</h2>",
             "split_on_dash": false,
@@ -67,7 +68,7 @@
         "text_P9G7zB": {
           "type": "text",
           "settings": {
-            "text": "<p>Lip Products</p>",
+            "text": "<p>Special Bundle Price</p>",
             "split_on_dash": false,
             "width": "fit-content",
             "max_width": "narrow",
@@ -92,9 +93,8 @@
         },
         "text_y3rpGh": {
           "type": "text",
-          "disabled": true,
           "settings": {
-            "text": "<p>Any Cream Blush + Any Powder Blush</p>",
+            "text": "<p>Any Lip Sync Gel Liner + Heart Sharpener</p>",
             "split_on_dash": false,
             "width": "fit-content",
             "max_width": "normal",
@@ -120,7 +120,7 @@
         "text_HHWWBU": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>TODAY ONLY! </strong>No code required, discount automatically applied incart. Excludes new arrivals.</p>",
+            "text": "<p><strong>TODAY ONLY! </strong>To redeem add Lip Liner and Heart Sharpener to cart, discount automatically applied.</p>",
             "split_on_dash": false,
             "width": "fit-content",
             "max_width": "normal",
@@ -150,6 +150,186 @@
         "text_P9G7zB",
         "text_y3rpGh",
         "text_HHWWBU"
+      ],
+      "disabled": true,
+      "name": "Day 5",
+      "settings": {
+        "media_type_1": "image",
+        "image_1": "shopify://shop_images/Untitled-4-expanded.jpg",
+        "media_type_2": "image",
+        "stack_media_on_mobile": false,
+        "custom_mobile_media": true,
+        "media_type_1_mobile": "image",
+        "image_1_mobile": "shopify://shop_images/Mobile-Homepage-BFCM-v2.jpg",
+        "media_type_2_mobile": "image",
+        "link": "",
+        "open_in_new_tab": false,
+        "content_direction": "column",
+        "vertical_on_mobile": false,
+        "horizontal_alignment": "center",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 0,
+        "section_width": "page-width",
+        "section_height": "custom",
+        "section_height_custom": 0,
+        "mobile_aspect_ratio": "1 / 1",
+        "content_position": "default",
+        "content_position_mobile": "center-center",
+        "background_color": "#f594be",
+        "toggle_overlay": false,
+        "overlay_color": "#f594be",
+        "overlay_style": "solid",
+        "gradient_direction": "to bottom",
+        "blurred_reflection": false,
+        "reflection_opacity": 75,
+        "padding-block-start": 0,
+        "padding-block-end": 35
+      }
+    },
+    "hero_KAz9PD": {
+      "type": "hero",
+      "blocks": {
+        "text_djfjGK": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Day 4</strong></p>",
+            "split_on_dash": false,
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "1.125rem",
+            "line_height": "tight",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "background": false,
+            "background_color": "#ffffff",
+            "corner_radius": 0,
+            "padding-block-start": 10,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_tjc3iq": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>20% Off</h2>",
+            "split_on_dash": false,
+            "width": "fit-content",
+            "max_width": "narrow",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-accent--family)",
+            "font_size": "5.5rem",
+            "line_height": "tight",
+            "letter_spacing": "loose",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "#000000",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_HUTQ7k": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Lip Products</p>",
+            "split_on_dash": false,
+            "width": "fit-content",
+            "max_width": "narrow",
+            "alignment": "left",
+            "type_preset": "custom",
+            "font": "var(--font-accent--family)",
+            "font_size": "2rem",
+            "line_height": "tight",
+            "letter_spacing": "loose",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "#000000",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_mbthWc": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Any Cream Blush + Any Powder Blush</p>",
+            "split_on_dash": false,
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "0.875rem",
+            "line_height": "tight",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "background": false,
+            "background_color": "#ffffff",
+            "corner_radius": 0,
+            "padding-block-start": 10,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_WAketd": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>TODAY ONLY! </strong>No code required, discount automatically applied in cart. Excludes new arrivals.</p>",
+            "split_on_dash": false,
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "0.625rem",
+            "line_height": "tight",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "background": false,
+            "background_color": "#ffffff",
+            "corner_radius": 0,
+            "padding-block-start": 10,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_djfjGK",
+        "text_tjc3iq",
+        "text_HUTQ7k",
+        "text_mbthWc",
+        "text_WAketd"
       ],
       "name": "Day 4",
       "settings": {
@@ -2857,6 +3037,7 @@
   },
   "order": [
     "hero_iq7AHQ",
+    "hero_KAz9PD",
     "collection_list_EFbrFF",
     "hero_iWETEJ",
     "image_grid_premium_y9Pzf7",
