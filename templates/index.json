@@ -318,7 +318,7 @@
               "name": "t:names.product_title",
               "settings": {
                 "split_on_dash": true,
-                "show_subtitle": false,
+                "show_subtitle": true,
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "center",
@@ -333,29 +333,6 @@
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
-                "padding-block-start": 4,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "combined_listings_card_tAj3cf": {
-              "type": "combined-listings-card",
-              "name": "t:names.combined_listings_card",
-              "settings": {
-                "swatch_shape": "square",
-                "swatch_shape_radius": 8,
-                "swatch_size": "medium",
-                "swatch_size_custom": 24,
-                "max_visible_swatches": 12,
-                "swatch_gap": 6,
-                "swatch_border_width": 1,
-                "show_tooltips": false,
-                "tooltip_background": "",
-                "tooltip_text_color": "",
-                "tooltip_font_size": 13,
-                "out_of_stock_style": "hidden",
                 "padding-block-start": 4,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
@@ -379,8 +356,31 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "text_color": "",
-                "padding-block-start": 18,
+                "padding-block-start": 8,
                 "padding-block-end": 18,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "combined_listings_card_tAj3cf": {
+              "type": "combined-listings-card",
+              "name": "t:names.combined_listings_card",
+              "settings": {
+                "swatch_shape": "square",
+                "swatch_shape_radius": 8,
+                "swatch_size": "small",
+                "swatch_size_custom": 24,
+                "max_visible_swatches": 4,
+                "swatch_gap": 5,
+                "swatch_border_width": 1,
+                "show_tooltips": false,
+                "tooltip_background": "",
+                "tooltip_text_color": "",
+                "tooltip_font_size": 13,
+                "out_of_stock_style": "hidden",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
               },
@@ -408,7 +408,7 @@
                 "input_border_color": "{{ settings.color_palette.foreground }}",
                 "border_width": 1,
                 "border_radius": 0,
-                "padding-block-start": 0,
+                "padding-block-start": 15,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
@@ -455,8 +455,8 @@
           "block_order": [
             "product_card_gallery_Mxhpq4",
             "product_title_gMywWA",
-            "combined_listings_card_tAj3cf",
             "price_n8aRHD",
+            "combined_listings_card_tAj3cf",
             "buy_buttons_FiiTAn"
           ]
         }
@@ -464,10 +464,10 @@
       "disabled": true,
       "name": "Day 5 Collection",
       "settings": {
-        "collection": "lip-liner",
+        "collection": "12-deals-of-trixmas-day-5",
         "layout_type": "carousel",
         "carousel_on_mobile": false,
-        "max_products": 12,
+        "max_products": 13,
         "columns": 3,
         "mobile_columns": "2",
         "mobile_card_size": "60cqw",
@@ -478,7 +478,7 @@
         "section_width": "page-width",
         "horizontal_alignment": "center",
         "gap": 0,
-        "background_color": "#F392BD",
+        "background_color": "#f392bd",
         "padding-block-start": 10,
         "padding-block-end": 48
       }
