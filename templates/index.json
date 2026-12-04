@@ -292,8 +292,8 @@
             "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 16,
-            "padding-inline-start": 16,
-            "padding-inline-end": 16
+            "padding-inline-start": 6,
+            "padding-inline-end": 6
           },
           "blocks": {
             "product_card_gallery_Mxhpq4": {
@@ -324,7 +324,7 @@
                 "alignment": "center",
                 "type_preset": "custom",
                 "font": "var(--font-heading--family)",
-                "font_size": "1.25rem",
+                "font_size": "1.125rem",
                 "line_height": "normal",
                 "letter_spacing": "normal",
                 "case": "none",
@@ -464,11 +464,11 @@
       "disabled": true,
       "name": "Day 6 Collection",
       "settings": {
-        "collection": "12-deals-of-trixmas-day-5",
-        "layout_type": "carousel",
+        "collection": "12-days-of-trixmas-day-6",
+        "layout_type": "grid",
         "carousel_on_mobile": false,
-        "max_products": 13,
-        "columns": 3,
+        "max_products": 2,
+        "columns": 2,
         "mobile_columns": "2",
         "mobile_card_size": "60cqw",
         "columns_gap": 2,
