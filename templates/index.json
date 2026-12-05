@@ -1015,7 +1015,6 @@
         "text_9XjeeX",
         "text_trnxm6"
       ],
-      "disabled": true,
       "name": "Day 5",
       "settings": {
         "media_type_1": "image",
@@ -1325,7 +1324,6 @@
           ]
         }
       },
-      "disabled": true,
       "name": "Day 5 Collection",
       "settings": {
         "collection": "12-deals-of-trixmas-day-5",
@@ -1489,6 +1487,7 @@
         "text_mbthWc",
         "text_WAketd"
       ],
+      "disabled": true,
       "name": "Day 4",
       "settings": {
         "media_type_1": "image",
@@ -1672,6 +1671,7 @@
       "block_order": [
         "group_WyGMBm"
       ],
+      "disabled": true,
       "name": "Day 4 Lip Categories",
       "settings": {
         "collection_list": [
