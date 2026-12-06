@@ -541,7 +541,6 @@
         "text_y3rpGh",
         "text_HHWWBU"
       ],
-      "disabled": true,
       "name": "Day 6",
       "settings": {
         "media_type_1": "image",
@@ -851,7 +850,6 @@
           ]
         }
       },
-      "disabled": true,
       "name": "Day 6 Collection",
       "settings": {
         "collection": "12-days-of-trixmas-day-6",
@@ -1015,6 +1013,7 @@
         "text_9XjeeX",
         "text_trnxm6"
       ],
+      "disabled": true,
       "name": "Day 5",
       "settings": {
         "media_type_1": "image",
@@ -1324,6 +1323,7 @@
           ]
         }
       },
+      "disabled": true,
       "name": "Day 5 Collection",
       "settings": {
         "collection": "12-deals-of-trixmas-day-5",
