@@ -186,7 +186,6 @@
         "spacer_prdgyX",
         "button_J9nnD7"
       ],
-      "disabled": true,
       "name": "Day 7",
       "settings": {
         "media_type_1": "image",
@@ -370,7 +369,6 @@
       "block_order": [
         "group_qcqzFg"
       ],
-      "disabled": true,
       "name": "Day 7 Categories",
       "settings": {
         "collection_list": [
@@ -541,6 +539,7 @@
         "text_y3rpGh",
         "text_HHWWBU"
       ],
+      "disabled": true,
       "name": "Day 6",
       "settings": {
         "media_type_1": "image",
@@ -850,6 +849,7 @@
           ]
         }
       },
+      "disabled": true,
       "name": "Day 6 Collection",
       "settings": {
         "collection": "12-days-of-trixmas-day-6",
