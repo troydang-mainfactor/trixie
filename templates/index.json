@@ -120,7 +120,7 @@
         "text_mCU3Rg": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>TODAY ONLY! </strong>No code required.</p>",
+            "text": "<p><strong>TODAY ONLY! </strong>To redeem, add Matte Lipstick and Gel Liner to cart, no code required.</p>",
             "split_on_dash": false,
             "width": "fit-content",
             "max_width": "normal",
@@ -498,13 +498,13 @@
         }
       },
       "disabled": true,
-      "name": "Day 6 Collection",
+      "name": "Day 8-Matte Lipstick",
       "settings": {
-        "collection": "12-days-of-trixmas-day-6",
+        "collection": "matte-lipstick",
         "layout_type": "grid",
-        "carousel_on_mobile": false,
-        "max_products": 2,
-        "columns": 2,
+        "carousel_on_mobile": true,
+        "max_products": 3,
+        "columns": 3,
         "mobile_columns": "2",
         "mobile_card_size": "60cqw",
         "columns_gap": 2,
@@ -792,12 +792,12 @@
         }
       },
       "disabled": true,
-      "name": "Day 5 Collection",
+      "name": "Day 8-Lip Liner",
       "settings": {
-        "collection": "12-deals-of-trixmas-day-5",
+        "collection": "lip-liner",
         "layout_type": "carousel",
         "carousel_on_mobile": false,
-        "max_products": 13,
+        "max_products": 12,
         "columns": 3,
         "mobile_columns": "2",
         "mobile_card_size": "60cqw",
@@ -1182,181 +1182,6 @@
           "tools",
           "apparel",
           "accessories"
-        ],
-        "layout_type": "carousel",
-        "carousel_on_mobile": false,
-        "columns": 4,
-        "mobile_columns": "2",
-        "mobile_card_size": "60cqw",
-        "columns_gap": 8,
-        "bento_gap": 8,
-        "rows_gap": 8,
-        "max_collections": 4,
-        "icons_style": "arrow",
-        "icons_shape": "circle",
-        "section_width": "page-width",
-        "gap": 12,
-        "background_color": "#f392bd",
-        "padding-block-start": 0,
-        "padding-block-end": 36
-      }
-    },
-    "collection_list_EFbrFF": {
-      "type": "collection-list",
-      "blocks": {
-        "group_WyGMBm": {
-          "type": "group",
-          "name": "t:names.header",
-          "disabled": true,
-          "settings": {
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 12,
-            "show_above_media_mobile": false,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "background_media": "none",
-            "background_color": "",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_color": "",
-            "border_radius": 0,
-            "link": "",
-            "open_in_new_tab": false,
-            "placeholder": "",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "text_MCVKiG": {
-              "type": "text",
-              "name": "t:names.text",
-              "settings": {
-                "text": "",
-                "split_on_dash": false,
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "rte",
-                "font": "var(--font-body--family)",
-                "font_size": "",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "text_color": "",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 16,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "text_MCVKiG"
-          ]
-        },
-        "static-collection-card": {
-          "type": "_collection-card",
-          "name": "t:names.collection_card",
-          "static": true,
-          "settings": {
-            "placement": "below_image",
-            "horizontal_alignment": "center",
-            "vertical_alignment": "flex-end",
-            "collection_card_gap": 8,
-            "background_color": "",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_color": "",
-            "border_radius": 0
-          },
-          "blocks": {
-            "collection_title_ctNGLq": {
-              "type": "collection-title",
-              "name": "t:names.collection_title",
-              "settings": {
-                "width": "fit-content",
-                "max_width": "narrow",
-                "alignment": "left",
-                "type_preset": "h5",
-                "font": "var(--font-body--family)",
-                "font_size": "",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "background": false,
-                "background_color": "",
-                "text_color": "#000000",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "collection-card-image": {
-              "type": "_collection-card-image",
-              "name": "t:names.collection_card_image",
-              "static": true,
-              "settings": {
-                "image_ratio": "adapt",
-                "toggle_overlay": false,
-                "overlay_color": "#eb008b2e",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "border": "solid",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_color": "#000000",
-                "border_radius": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "collection_title_ctNGLq"
-          ]
-        }
-      },
-      "block_order": [
-        "group_WyGMBm"
-      ],
-      "disabled": true,
-      "name": "Day 4 Lip Categories",
-      "settings": {
-        "collection_list": [
-          "lip-gloss",
-          "lip-gloss-sticks",
-          "lip-liner",
-          "lip-set",
-          "lip-stain",
-          "lipstick"
         ],
         "layout_type": "carousel",
         "carousel_on_mobile": false,
@@ -3875,7 +3700,6 @@
     "product_list_hXqqd3",
     "hero_dC3qRf",
     "collection_list_dNE9cq",
-    "collection_list_EFbrFF",
     "hero_iWETEJ",
     "image_grid_premium_y9Pzf7",
     "product_list_zVNUBP",
