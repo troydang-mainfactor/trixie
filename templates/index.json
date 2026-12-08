@@ -187,7 +187,6 @@
         "spacer_prdgyX",
         "button_J9nnD7"
       ],
-      "disabled": true,
       "name": "Day 8",
       "settings": {
         "media_type_1": "image",
@@ -497,7 +496,6 @@
           ]
         }
       },
-      "disabled": true,
       "name": "Day 8-Matte Lipstick",
       "settings": {
         "collection": "matte-lipstick",
@@ -791,7 +789,6 @@
           ]
         }
       },
-      "disabled": true,
       "name": "Day 8-Lip Liner",
       "settings": {
         "collection": "lip-liner",
@@ -990,6 +987,7 @@
         "spacer_FiRkKX",
         "button_CqWrpt"
       ],
+      "disabled": true,
       "name": "Day 7",
       "settings": {
         "media_type_1": "image",
@@ -1173,6 +1171,7 @@
       "block_order": [
         "group_qcqzFg"
       ],
+      "disabled": true,
       "name": "Day 7 Categories",
       "settings": {
         "collection_list": [
