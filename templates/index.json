@@ -15,7 +15,7 @@
         "text_BVKpt7": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>Day 8</strong></p>",
+            "text": "<p><strong>Day 9</strong></p>",
             "split_on_dash": false,
             "width": "fit-content",
             "max_width": "normal",
@@ -186,7 +186,6 @@
         "spacer_prdgyX",
         "button_J9nnD7"
       ],
-      "disabled": true,
       "name": "Day 9",
       "settings": {
         "media_type_1": "image",
@@ -496,7 +495,6 @@
           ]
         }
       },
-      "disabled": true,
       "name": "Day 9",
       "settings": {
         "collection": "liquid-eyeshadow",
@@ -696,6 +694,7 @@
         "spacer_MdfFXd",
         "button_Vh6466"
       ],
+      "disabled": true,
       "name": "Day 8",
       "settings": {
         "media_type_1": "image",
@@ -1005,6 +1004,7 @@
           ]
         }
       },
+      "disabled": true,
       "name": "Day 8-Matte Lipstick",
       "settings": {
         "collection": "matte-lipstick",
@@ -1298,6 +1298,7 @@
           ]
         }
       },
+      "disabled": true,
       "name": "Day 8-Lip Liner",
       "settings": {
         "collection": "lip-liner",
