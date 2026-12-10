@@ -401,6 +401,7 @@
             "combined_listings_card_P9eibr": {
               "type": "combined-listings-card",
               "name": "t:names.combined_listings_card",
+              "disabled": true,
               "settings": {
                 "swatch_shape": "square",
                 "swatch_shape_radius": 8,
@@ -499,11 +500,11 @@
       "disabled": true,
       "name": "Day 11 Collection",
       "settings": {
-        "collection": "day-10",
-        "layout_type": "grid",
+        "collection": "liquid-eyeshadow",
+        "layout_type": "carousel",
         "carousel_on_mobile": true,
-        "max_products": 2,
-        "columns": 2,
+        "max_products": 6,
+        "columns": 4,
         "mobile_columns": "2",
         "mobile_card_size": "60cqw",
         "columns_gap": 2,
