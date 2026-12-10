@@ -220,8 +220,8 @@
         "gradient_direction": "to bottom",
         "blurred_reflection": false,
         "reflection_opacity": 75,
-        "padding-block-start": 36,
-        "padding-block-end": 0
+        "padding-block-start": 100,
+        "padding-block-end": 53
       }
     },
     "product_list_zVqEbL": {
