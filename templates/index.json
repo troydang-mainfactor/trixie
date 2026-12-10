@@ -187,7 +187,6 @@
         "spacer_prdgyX",
         "button_J9nnD7"
       ],
-      "disabled": true,
       "name": "Day 10",
       "settings": {
         "media_type_1": "image",
@@ -497,7 +496,6 @@
           ]
         }
       },
-      "disabled": true,
       "name": "Day 10 Collection",
       "settings": {
         "collection": "day-10",
@@ -696,6 +694,7 @@
         "spacer_CTRdjY",
         "button_zV68eJ"
       ],
+      "disabled": true,
       "name": "Day 9",
       "settings": {
         "media_type_1": "image",
@@ -1005,6 +1004,7 @@
           ]
         }
       },
+      "disabled": true,
       "name": "Day 9",
       "settings": {
         "collection": "liquid-eyeshadow",
