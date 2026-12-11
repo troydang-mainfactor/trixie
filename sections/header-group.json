@@ -50,13 +50,13 @@
           "type": "_announcement",
           "name": "t:names.announcement",
           "settings": {
-            "text": "Select 3-Day Shipping at checkout for delivery by Dec 24",
+            "text": "Checkout with 3-Day Shipping for delivery by Dec 24 📦🎄",
             "link": "",
             "font": "var(--font-subheading--family)",
             "font_size": "0.75rem",
             "weight": "",
-            "letter_spacing": "normal",
-            "case": "none",
+            "letter_spacing": "loose",
+            "case": "uppercase",
             "text_color": ""
           },
           "blocks": {}
