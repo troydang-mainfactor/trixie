@@ -14,29 +14,13 @@
     "header_announcements_9jGBFp": {
       "type": "header-announcements",
       "blocks": {
-        "announcement_j8Tgfi": {
+        "announcement_hAhHWQ": {
           "type": "_announcement",
-          "name": "t:names.announcement",
+          "name": "12/16 Update",
           "disabled": true,
           "settings": {
-            "text": "<strong>BLACK FRIDAY IS HERE!</strong> Up To 70% Off Sitewide",
-            "link": "shopify://collections/bestsellers",
-            "font": "var(--font-body--family)",
-            "font_size": "0.75rem",
-            "weight": "",
-            "letter_spacing": "loose",
-            "case": "uppercase",
-            "text_color": ""
-          },
-          "blocks": {}
-        },
-        "announcement_gMfUKr": {
-          "type": "_announcement",
-          "name": "t:names.announcement",
-          "disabled": true,
-          "settings": {
-            "text": "Free Lipstick with an $80 Purchase",
-            "link": "shopify://collections/bestsellers",
+            "text": "<strong>Last Chance!</strong> Checkout with 3-Day Shipping for Delivery by Dec 24 📦🎄",
+            "link": "",
             "font": "var(--font-subheading--family)",
             "font_size": "0.75rem",
             "weight": "",
@@ -46,7 +30,7 @@
           },
           "blocks": {}
         },
-        "announcement_hAhHWQ": {
+        "announcement_9mTWKw": {
           "type": "_announcement",
           "name": "t:names.announcement",
           "settings": {
@@ -78,49 +62,10 @@
         }
       },
       "block_order": [
-        "announcement_j8Tgfi",
-        "announcement_gMfUKr",
         "announcement_hAhHWQ",
+        "announcement_9mTWKw",
         "announcement_Bh4dGe"
       ],
-      "name": "t:names.announcement_bar",
-      "settings": {
-        "display_style": "slideshow",
-        "speed": 5,
-        "marquee_speed_factor": 50,
-        "marquee_direction": "normal",
-        "marquee_gap": 51,
-        "section_width": "page-width",
-        "background_color": "{{ settings.color_palette.color5 }}",
-        "divider_width": 1,
-        "divider_color": "{{ settings.color_palette.color5 }}",
-        "padding-block-start": 10,
-        "padding-block-end": 10
-      }
-    },
-    "header_announcements_Uqc3JT": {
-      "type": "header-announcements",
-      "blocks": {
-        "announcement_gApaTY": {
-          "type": "_announcement",
-          "name": "t:names.announcement",
-          "settings": {
-            "text": "Select 3-Day shipping at checkout for delivery by Dec 24",
-            "link": "shopify://collections/new-arrivals-and-restocks",
-            "font": "var(--font-subheading--family)",
-            "font_size": "0.75rem",
-            "weight": "",
-            "letter_spacing": "loose",
-            "case": "uppercase",
-            "text_color": ""
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "announcement_gApaTY"
-      ],
-      "disabled": true,
       "name": "t:names.announcement_bar",
       "settings": {
         "display_style": "slideshow",
@@ -238,7 +183,6 @@
   },
   "order": [
     "header_announcements_9jGBFp",
-    "header_announcements_Uqc3JT",
     "header_section",
     "auto_add_to_cart_dMxhMc"
   ]
