@@ -122,12 +122,18 @@ export class Slideshow extends Component {
 
   requiredRefs = ['scroller'];
 
+  #focusObserver = new MutationObserver(() => syncSlideFocus(this));
+
   async connectedCallback() {
     super.connectedCallback();
 
     // Register with shared viewport observer for lazy scroll enablement.
     // This prevents iOS Safari crashes caused by too many compositor layers.
     SlideshowViewportObserver.getInstance().observe(this);
+
+    // Keep keyboard focus on the slides that are actually showing
+    this.#focusObserver.observe(this, { attributeFilter: ['aria-hidden'], childList: true, subtree: true });
+    syncSlideFocus(this);
 
     // Wait for any in-progress view transitions to finish
     if (viewTransition.current) {
@@ -145,6 +151,7 @@ export class Slideshow extends Component {
 
     // Unregister from shared viewport observer
     SlideshowViewportObserver.getInstance().unobserve(this);
+    this.#focusObserver.disconnect();
 
     if (this.#scroll) {
       const { scroller } = this.refs;
@@ -940,6 +947,32 @@ export class Slideshow extends Component {
     });
 
     return visibleSlides.length;
+  }
+}
+
+const FOCUSABLE = 'a[href], button, input, select, textarea, [tabindex]:not([tabindex="-1"]), [data-slide-tabindex]';
+
+/**
+ * Off-screen slides carry aria-hidden="true", which hides them from screen readers but not from the Tab key.
+ * Take their links and buttons out of the tab order while hidden, and give them back when they show.
+ * Nested slideshows (card image galleries inside a product carousel) follow the closest hidden slide.
+ * @param {HTMLElement} root
+ */
+function syncSlideFocus(root) {
+  for (const el of root.querySelectorAll(FOCUSABLE)) {
+    if (!(el instanceof HTMLElement)) continue;
+    const hidden = Boolean(el.closest('slideshow-slide[aria-hidden="true"]'));
+    const parked = 'slideTabindex' in el.dataset;
+
+    if (hidden && !parked) {
+      el.dataset.slideTabindex = el.getAttribute('tabindex') ?? '';
+      el.setAttribute('tabindex', '-1');
+    } else if (!hidden && parked) {
+      const original = el.dataset.slideTabindex;
+      if (original) el.setAttribute('tabindex', original);
+      else el.removeAttribute('tabindex');
+      delete el.dataset.slideTabindex;
+    }
   }
 }
 

@@ -77,6 +77,9 @@ class CartIcon extends Component {
 
     this.currentCartCount = itemCount;
 
+    const action = /** @type {HTMLElement | null} */ (this.closest('[data-cart-label-prefix]'));
+    action?.setAttribute('aria-label', `${action.dataset.cartLabelPrefix}${itemCount}`);
+
     this.classList.toggle('header-actions__cart-icon--has-cart', itemCount > 0);
 
     sessionStorage.setItem(

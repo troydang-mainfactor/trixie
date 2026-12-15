@@ -416,7 +416,7 @@
         "layout_type": "grid",
         "columns": 4,
         "mobile_columns": "2",
-        "enable_infinite_scroll": true,
+        "enable_infinite_scroll": false,
         "products_per_page": 24,
         "product_grid_width": "centered",
         "full_width_on_mobile": true,

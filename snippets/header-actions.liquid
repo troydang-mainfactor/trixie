@@ -113,6 +113,9 @@
     </div>
   {% endif %}
 
+  {%- # Screen readers announce the item count with the cart button (cart-icon.js keeps it current) -%}
+  {%- capture cart_label_prefix -%}{{ 'accessibility.cart' | t }}, {{ 'accessibility.cart_count' | t }}: {%- endcapture -%}
+  {%- assign cart_label_prefix = cart_label_prefix | append: ' ' -%}
   {% if settings.cart_type == 'drawer' and template.name != 'cart' %}
     <button
       class="header-actions__action button-unstyled{% if display_style == 'text' %} header-actions__text-style{% endif %}"
@@ -120,8 +123,8 @@
       aria-haspopup="dialog"
       aria-expanded="false"
       aria-controls="cart-drawer"
-      aria-label="{{ 'accessibility.cart' | t }}"
-      aria-describedby="cart-bubble-text"
+      aria-label="{{ cart_label_prefix }}{{ cart.item_count }}"
+      data-cart-label-prefix="{{ cart_label_prefix }}"
       data-testid="cart-drawer-trigger"
     >
       {{ cart_icon }}
@@ -130,8 +133,8 @@
     <a
       href="{{ routes.cart_url }}"
       class="header-actions__action action__cart{% if display_style == 'text' %} header-actions__text-style{% endif %}"
-      aria-label="{{ 'accessibility.cart' | t }}"
-      aria-describedby="cart-bubble-text"
+      aria-label="{{ cart_label_prefix }}{{ cart.item_count }}"
+      data-cart-label-prefix="{{ cart_label_prefix }}"
     >
       {{ cart_icon }}
     </a>
