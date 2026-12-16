@@ -17,7 +17,6 @@
         "announcement_hAhHWQ": {
           "type": "_announcement",
           "name": "12/16 Update",
-          "disabled": true,
           "settings": {
             "text": "<strong>Last Chance!</strong> Checkout with 3-Day Shipping for Delivery by Dec 24 📦🎄",
             "link": "",
@@ -33,6 +32,7 @@
         "announcement_9mTWKw": {
           "type": "_announcement",
           "name": "t:names.announcement",
+          "disabled": true,
           "settings": {
             "text": "Checkout with 3-Day Shipping for delivery by Dec 24 📦🎄",
             "link": "",
