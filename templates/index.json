@@ -117,7 +117,6 @@
         "text_UnaPRd",
         "button_Laxrwz"
       ],
-      "disabled": true,
       "name": "12/16 Sale",
       "settings": {
         "media_type_1": "image",
@@ -189,7 +188,7 @@
                 "wrap": "pretty",
                 "background": false,
                 "background_color": "",
-                "text_color": "#EDBDDB",
+                "text_color": "#edbddb",
                 "corner_radius": 0,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
@@ -211,7 +210,7 @@
                 "border": "solid",
                 "border_width": 4,
                 "border_opacity": 100,
-                "border_color": "#EDBDDB",
+                "border_color": "#edbddb",
                 "border_radius": 30
               },
               "blocks": {}
@@ -222,7 +221,6 @@
           ]
         }
       },
-      "disabled": true,
       "custom_css": [
         ".section,.page-width,.color-scheme,[class*=\"color-\"],.gradient {background: #000000 !important;}"
       ],
@@ -2378,7 +2376,6 @@
   "order": [
     "hero_kqenDx",
     "collection_list_8GcbcF",
-    "hero_jVaWmY",
     "image_grid_premium_LYJpTw",
     "hero_tPDBGg",
     "hero_TkDRPK",
@@ -2386,6 +2383,7 @@
     "image_grid_premium_y9Pzf7",
     "collection_list_r9Mh98",
     "collection_list_gtFELY",
+    "hero_jVaWmY",
     "product_list_fa6P9H",
     "hero_HzznB9",
     "1785093859400218fe",
