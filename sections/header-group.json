@@ -18,7 +18,7 @@
           "type": "_announcement",
           "name": "12/16 Update",
           "settings": {
-            "text": "<strong>Last Chance!</strong> Checkout with 3-Day Shipping for Delivery by Dec 24 📦🎄",
+            "text": "<strong>Last Chance!</strong> Checkout with 2-Day Shipping for Delivery by Dec 24 📦🎄",
             "link": "",
             "font": "var(--font-subheading--family)",
             "font_size": "0.75rem",
