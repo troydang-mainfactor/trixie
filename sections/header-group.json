@@ -17,6 +17,7 @@
         "announcement_hAhHWQ": {
           "type": "_announcement",
           "name": "12/16 Update",
+          "disabled": true,
           "settings": {
             "text": "<strong>Last Chance!</strong> Checkout with 2-Day Shipping for Delivery by Dec 24 📦🎄",
             "link": "",
