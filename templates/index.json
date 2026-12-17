@@ -117,6 +117,7 @@
         "text_UnaPRd",
         "button_Laxrwz"
       ],
+      "disabled": true,
       "name": "12/16 Sale",
       "settings": {
         "media_type_1": "image",
@@ -221,6 +222,7 @@
           ]
         }
       },
+      "disabled": true,
       "custom_css": [
         ".section,.page-width,.color-scheme,[class*=\"color-\"],.gradient {background: #000000 !important;}"
       ],
@@ -375,7 +377,6 @@
       "block_order": [
         "group_LD9MqP"
       ],
-      "disabled": true,
       "name": "Hero Trixie Hollow",
       "settings": {
         "media_type_1": "image",
@@ -475,7 +476,6 @@
         "image_6JyCxz",
         "image_A4Jkwx"
       ],
-      "disabled": true,
       "name": "Premium Image Grid Trixie Hollow",
       "settings": {
         "columns": 4,
