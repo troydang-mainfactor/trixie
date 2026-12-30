@@ -29,6 +29,21 @@
           },
           "blocks": {}
         },
+        "announcement_Bh4dGe": {
+          "type": "_announcement",
+          "name": "t:names.announcement",
+          "settings": {
+            "text": "Free US Shipping on $70+ Orders",
+            "link": "shopify://collections/new-arrivals-and-restocks",
+            "font": "var(--font-subheading--family)",
+            "font_size": "0.75rem",
+            "weight": "",
+            "letter_spacing": "loose",
+            "case": "uppercase",
+            "text_color": ""
+          },
+          "blocks": {}
+        },
         "announcement_hAhHWQ": {
           "type": "_announcement",
           "name": "12/16 Update",
@@ -60,28 +75,13 @@
             "text_color": ""
           },
           "blocks": {}
-        },
-        "announcement_Bh4dGe": {
-          "type": "_announcement",
-          "name": "t:names.announcement",
-          "settings": {
-            "text": "Free US Shipping on $70+ Orders",
-            "link": "shopify://collections/new-arrivals-and-restocks",
-            "font": "var(--font-subheading--family)",
-            "font_size": "0.75rem",
-            "weight": "",
-            "letter_spacing": "loose",
-            "case": "uppercase",
-            "text_color": ""
-          },
-          "blocks": {}
         }
       },
       "block_order": [
         "announcement_bVH99h",
+        "announcement_Bh4dGe",
         "announcement_hAhHWQ",
-        "announcement_9mTWKw",
-        "announcement_Bh4dGe"
+        "announcement_9mTWKw"
       ],
       "name": "t:names.announcement_bar",
       "settings": {
