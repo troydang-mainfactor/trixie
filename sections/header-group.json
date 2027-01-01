@@ -17,6 +17,7 @@
         "announcement_bVH99h": {
           "type": "_announcement",
           "name": "t:names.announcement",
+          "disabled": true,
           "settings": {
             "text": "END OF YEAR SALE! 27% OFF",
             "link": "",
